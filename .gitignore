@@ -17,9 +17,6 @@ dist-ssr
 .env.*
 !.env.example
 assets/exercise-image-sources/
-# These existing photos have no verified redistribution licenses.
-public/images/exercises/*.webp
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -30,3 +27,5 @@ public/images/exercises/*.webp
 *.njsproj
 *.sln
 *.sw?
+
+.vercel

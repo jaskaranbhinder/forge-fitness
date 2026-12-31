@@ -28,6 +28,6 @@ The exercise database has 90 expected images. There are currently 42 processed l
 
 Earlier Wikimedia candidates remain research notes only. The current locally supplied files have no source URLs or license details recorded, so their redistribution status remains unverified.
 
-## Public deployment safeguard
+## Production image delivery
 
-Until redistribution rights are verified, `.gitignore` excludes the unverified WebP files and `vite.config.js` disables Vite's `public/` copy step. Production builds therefore contain no exercise photographs; the existing `ExerciseImage` dumbbell fallback remains available. Local source and public files are left in the workspace for later licensing review.
+The 42 processed WebP assets are kept in `public/images/exercises/` and copied by Vite to the same path under `dist/`. The stable exercise IDs and existing `/images/exercises/<exercise-id>.webp` references remain unchanged. The other 48 exercises use the existing `ExerciseImage` fallback. These local files have no recorded source URLs, creator names, or redistribution license details, so license verification remains unverified. Personal-use intent does not establish redistribution rights or make an unprotected deployment private.

@@ -10,6 +10,7 @@
     "validate:exercises": "node scripts/validate-exercises.js",
     "validate:routine": "node scripts/validate-routine.js",
     "validate:exercise-images": "node scripts/validate-exercise-images.js",
+    "validate:exercise-image-deployment": "node scripts/validate-exercise-image-deployment.mjs",
     "validate:workout": "node scripts/validate-workout.js",
     "validate:history": "node scripts/validate-history.js",
     "validate:performance": "node scripts/validate-performance.js",

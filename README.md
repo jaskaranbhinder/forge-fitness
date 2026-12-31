@@ -23,13 +23,13 @@ The assistant is deterministic and local. It makes no network calls and is not a
 
 ## Deployment and asset status
 
-No production deployment URL is available yet. GitHub and Vercel authentication are not configured in this workspace. Once authenticated, use `npx vercel login`, link or create the `forge-fitness` project with `npx vercel`, and deploy with `npx vercel --prod`.
+This workspace is linked locally to the Vercel project `forge`, but a production URL has not been verified from this environment. Use `npx vercel login` and `npx vercel --prod` after Vercel CLI authentication is available.
 
-The 42 local exercise WebP files have no verified redistribution licenses. Vite production builds therefore exclude `public/` (`publicDir: false`); exercise records remain available and the existing dumbbell fallback is used. The local photo files remain in the workspace and are excluded from Git by `.gitignore`. The other 48 exercise images are also served by the existing fallback. Review `docs/exercise-image-sources.md` before licensing or adding photos to a public build.
+The production build includes 42 processed exercise WebP images using their existing exercise IDs and paths. Their source URLs and redistribution licenses are not recorded, so licensing remains unverified; the owner requested restoration for personal use. The other 48 exercises use the existing fallback. Source JPEGs remain local and ignored by Git. Review `docs/exercise-image-sources.md` for asset provenance and processing details. An unprotected Vercel deployment is publicly accessible, not private.
 
 ## Known limitations
 
 - Headless Chrome and Edge crashed before rendering, so browser interaction and responsive visual QA remain unverified.
 - LocalStorage is browser-specific; cloud sync, authentication, and import are not implemented.
 - The workout logger does not distinguish warm-up from working sets and does not support specialized duration/distance metrics.
-- The project has not been deployed.
+- Deployment and live image delivery have not been verified from this workspace.
