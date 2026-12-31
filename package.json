@@ -1,0 +1,34 @@
+{
+  "name": "forge",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "validate:exercises": "node scripts/validate-exercises.js",
+    "validate:routine": "node scripts/validate-routine.js",
+    "validate:exercise-images": "node scripts/validate-exercise-images.js",
+    "validate:workout": "node scripts/validate-workout.js",
+    "validate:history": "node scripts/validate-history.js",
+    "validate:performance": "node scripts/validate-performance.js",
+    "validate:progression": "node scripts/validate-progression.js",
+    "validate:records": "node scripts/validate-records.js",
+    "validate:body-progress": "node scripts/validateBodyProgress.mjs",
+    "validate:final-features": "node scripts/validateFinalFeatures.mjs",
+    "process:exercise-images": "node scripts/process-exercise-images.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "vite": "^8.4.5"
+  }
+}

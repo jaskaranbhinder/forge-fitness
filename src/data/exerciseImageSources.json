@@ -1,0 +1,1714 @@
+{
+  "barbell-bench-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "barbell-bench-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/barbell-bench-press.jpg",
+    "expectedOutputPath": "/images/exercises/barbell-bench-press.webp",
+    "outputPath": "/images/exercises/barbell-bench-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "dimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "sourceFileSizeBytes": 24463,
+    "fileSizeBytes": 22922,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "dumbbell-bench-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "dumbell-bench-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/dumbell-bench-press.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-bench-press.webp",
+    "outputPath": "/images/exercises/dumbbell-bench-press.webp",
+    "sourceDimensions": {
+      "width": 1024,
+      "height": 1024
+    },
+    "sourceFileSizeBytes": 116257,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Photorealistic appearance includes visibly incoherent equipment lettering; real-photo provenance cannot be established."
+  },
+  "incline-barbell-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "incline-barbell-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/incline-barbell-press.jpg",
+    "expectedOutputPath": "/images/exercises/incline-barbell-press.webp",
+    "outputPath": "/images/exercises/incline-barbell-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "dimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "sourceFileSizeBytes": 32846,
+    "fileSizeBytes": 32998,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "incline-dumbbell-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "incline-dumbell-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/incline-dumbell-press.jpg",
+    "expectedOutputPath": "/images/exercises/incline-dumbbell-press.webp",
+    "outputPath": "/images/exercises/incline-dumbbell-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 638,
+      "height": 480
+    },
+    "dimensions": {
+      "width": 638,
+      "height": 480
+    },
+    "sourceFileSizeBytes": 24416,
+    "fileSizeBytes": 22844,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "lat-pulldown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "lat-pulldown.jpg",
+    "localSourcePath": "assets/exercise-image-sources/lat-pulldown.jpg",
+    "expectedOutputPath": "/images/exercises/lat-pulldown.webp",
+    "outputPath": "/images/exercises/lat-pulldown.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 487,
+      "height": 628
+    },
+    "dimensions": {
+      "width": 487,
+      "height": 628
+    },
+    "sourceFileSizeBytes": 55042,
+    "fileSizeBytes": 62300,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "dumbbell-lateral-raise": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "db lateral raises.jpg",
+    "localSourcePath": "assets/exercise-image-sources/db lateral raises.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-lateral-raise.webp",
+    "outputPath": "/images/exercises/dumbbell-lateral-raise.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 704,
+      "height": 435
+    },
+    "dimensions": {
+      "width": 704,
+      "height": 435
+    },
+    "sourceFileSizeBytes": 25316,
+    "fileSizeBytes": 27808,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "leg-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "leg press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/leg press.jpg",
+    "expectedOutputPath": "/images/exercises/leg-press.webp",
+    "outputPath": "/images/exercises/leg-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "dimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 40270,
+    "fileSizeBytes": 47778,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "back-extension": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "back extension.jpg",
+    "localSourcePath": "assets/exercise-image-sources/back extension.jpg",
+    "expectedOutputPath": "/images/exercises/back-extension.webp",
+    "outputPath": "/images/exercises/back-extension.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 515,
+      "height": 388
+    },
+    "dimensions": {
+      "width": 515,
+      "height": 388
+    },
+    "sourceFileSizeBytes": 24542,
+    "fileSizeBytes": 24166,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "barbell-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "barbell curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/barbell curl.jpg",
+    "expectedOutputPath": "/images/exercises/barbell-curl.webp",
+    "outputPath": "/images/exercises/barbell-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "dimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "sourceFileSizeBytes": 32732,
+    "fileSizeBytes": 33664,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "bent-over-rear-delt-fly": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "bent over rear delt fly.jpg",
+    "localSourcePath": "assets/exercise-image-sources/bent over rear delt fly.jpg",
+    "expectedOutputPath": "/images/exercises/bent-over-rear-delt-fly.webp",
+    "outputPath": "/images/exercises/bent-over-rear-delt-fly.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "dimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "sourceFileSizeBytes": 26876,
+    "fileSizeBytes": 26172,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "cable-crunch": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "cable crunch.jpg",
+    "localSourcePath": "assets/exercise-image-sources/cable crunch.jpg",
+    "expectedOutputPath": "/images/exercises/cable-crunch.webp",
+    "outputPath": "/images/exercises/cable-crunch.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "dimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 20142,
+    "fileSizeBytes": 18130,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "cable-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "cable curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/cable curl.jpg",
+    "expectedOutputPath": "/images/exercises/cable-curl.webp",
+    "outputPath": "/images/exercises/cable-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "dimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "sourceFileSizeBytes": 21569,
+    "fileSizeBytes": 18914,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "cable-lateral-raise": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "cable lateral raise.jpg",
+    "localSourcePath": "assets/exercise-image-sources/cable lateral raise.jpg",
+    "expectedOutputPath": "/images/exercises/cable-lateral-raise.webp",
+    "outputPath": "/images/exercises/cable-lateral-raise.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "dimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "sourceFileSizeBytes": 26739,
+    "fileSizeBytes": 25684,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "cable-fly": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "cable-fly.jpg",
+    "localSourcePath": "assets/exercise-image-sources/cable-fly.jpg",
+    "expectedOutputPath": "/images/exercises/cable-fly.webp",
+    "outputPath": "/images/exercises/cable-fly.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "dimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 46875,
+    "fileSizeBytes": 52590,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "single-arm-dumbbell-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "chest supported db row.jpg",
+    "localSourcePath": "assets/exercise-image-sources/chest supported db row.jpg",
+    "expectedOutputPath": "/images/exercises/single-arm-dumbbell-row.webp",
+    "outputPath": "/images/exercises/single-arm-dumbbell-row.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 721,
+      "height": 425
+    },
+    "dimensions": {
+      "width": 721,
+      "height": 425
+    },
+    "sourceFileSizeBytes": 34244,
+    "fileSizeBytes": 33914,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "content-reassigned",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified.",
+    "rejectedCandidates": [
+      {
+        "sourceFileName": "single arm dumbbell row.jpg",
+        "localSourcePath": "assets/exercise-image-sources/single arm dumbbell row.jpg",
+        "status": "rejected",
+        "reason": "Instructional line illustration; duplicate candidate is less suitable than the reviewed photo."
+      }
+    ]
+  },
+  "concentration-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "concentration  curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/concentration  curl.jpg",
+    "expectedOutputPath": "/images/exercises/concentration-curl.webp",
+    "outputPath": "/images/exercises/concentration-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "dimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 22886,
+    "fileSizeBytes": 20660,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "dumbbell-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "db curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/db curl.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-curl.webp",
+    "outputPath": "/images/exercises/dumbbell-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 638,
+      "height": 480
+    },
+    "dimensions": {
+      "width": 638,
+      "height": 480
+    },
+    "sourceFileSizeBytes": 22667,
+    "fileSizeBytes": 20608,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "dumbbell-shoulder-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "db shoulder press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/db shoulder press.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-shoulder-press.webp",
+    "outputPath": "/images/exercises/dumbbell-shoulder-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "dimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "sourceFileSizeBytes": 13789,
+    "fileSizeBytes": 11410,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "deadlift": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "deadlift.jpg",
+    "localSourcePath": "assets/exercise-image-sources/deadlift.jpg",
+    "expectedOutputPath": "/images/exercises/deadlift.webp",
+    "outputPath": "/images/exercises/deadlift.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "dimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 33230,
+    "fileSizeBytes": 35292,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "decline-bench-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "decline-bench-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/decline-bench-press.jpg",
+    "expectedOutputPath": "/images/exercises/decline-bench-press.webp",
+    "outputPath": "/images/exercises/decline-bench-press.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "dimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "sourceFileSizeBytes": 35459,
+    "fileSizeBytes": 37294,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "dumbbell-lunges": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "dumbell lunges.jpg",
+    "localSourcePath": "assets/exercise-image-sources/dumbell lunges.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-lunges.webp",
+    "outputPath": "/images/exercises/dumbbell-lunges.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "dimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "sourceFileSizeBytes": 24558,
+    "fileSizeBytes": 26804,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "ez-bar-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "ez bar curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/ez bar curl.jpg",
+    "expectedOutputPath": "/images/exercises/ez-bar-curl.webp",
+    "outputPath": "/images/exercises/ez-bar-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "dimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "sourceFileSizeBytes": 16003,
+    "fileSizeBytes": 12950,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "hammer-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "hammer curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/hammer curl.jpg",
+    "expectedOutputPath": "/images/exercises/hammer-curl.webp",
+    "outputPath": "/images/exercises/hammer-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "dimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 24893,
+    "fileSizeBytes": 22286,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "incline-dumbbell-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "incline db curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/incline db curl.jpg",
+    "expectedOutputPath": "/images/exercises/incline-dumbbell-curl.webp",
+    "outputPath": "/images/exercises/incline-dumbbell-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 275,
+      "height": 183
+    },
+    "dimensions": {
+      "width": 275,
+      "height": 183
+    },
+    "sourceFileSizeBytes": 9502,
+    "fileSizeBytes": 11792,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "incline-cable-fly": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "incline-cable-fly.jpg",
+    "localSourcePath": "assets/exercise-image-sources/incline-cable-fly.jpg",
+    "expectedOutputPath": "/images/exercises/incline-cable-fly.webp",
+    "outputPath": "/images/exercises/incline-cable-fly.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 594,
+      "height": 336
+    },
+    "dimensions": {
+      "width": 594,
+      "height": 336
+    },
+    "sourceFileSizeBytes": 25190,
+    "fileSizeBytes": 24140,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "leg-extension": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "leg extension.jpg",
+    "localSourcePath": "assets/exercise-image-sources/leg extension.jpg",
+    "expectedOutputPath": "/images/exercises/leg-extension.webp",
+    "outputPath": "/images/exercises/leg-extension.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "dimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 25039,
+    "fileSizeBytes": 26568,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "lying-leg-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "lying leg curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/lying leg curl.jpg",
+    "expectedOutputPath": "/images/exercises/lying-leg-curl.webp",
+    "outputPath": "/images/exercises/lying-leg-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 500,
+      "height": 333
+    },
+    "dimensions": {
+      "width": 500,
+      "height": 333
+    },
+    "sourceFileSizeBytes": 30205,
+    "fileSizeBytes": 29156,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "machine-chest-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "machine-chest-press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/machine-chest-press.jpg",
+    "expectedOutputPath": "/images/exercises/machine-chest-press.webp",
+    "outputPath": "/images/exercises/machine-chest-press.webp",
+    "sourceFormat": "WEBP",
+    "sourceDimensions": {
+      "width": 1200,
+      "height": 1200
+    },
+    "dimensions": {
+      "width": 768,
+      "height": 768
+    },
+    "sourceFileSizeBytes": 50872,
+    "fileSizeBytes": 37856,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "overhead-cable-extension": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "overhead cable extension.jpg",
+    "localSourcePath": "assets/exercise-image-sources/overhead cable extension.jpg",
+    "expectedOutputPath": "/images/exercises/overhead-cable-extension.webp",
+    "outputPath": "/images/exercises/overhead-cable-extension.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 415,
+      "height": 739
+    },
+    "dimensions": {
+      "width": 415,
+      "height": 739
+    },
+    "sourceFileSizeBytes": 26685,
+    "fileSizeBytes": 29742,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "pec-deck-fly": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "pec-deck-fly.jpg",
+    "localSourcePath": "assets/exercise-image-sources/pec-deck-fly.jpg",
+    "expectedOutputPath": "/images/exercises/pec-deck-fly.webp",
+    "outputPath": "/images/exercises/pec-deck-fly.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 487,
+      "height": 628
+    },
+    "dimensions": {
+      "width": 487,
+      "height": 628
+    },
+    "sourceFileSizeBytes": 49933,
+    "fileSizeBytes": 54752,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "plank": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "plank.jpg",
+    "localSourcePath": "assets/exercise-image-sources/plank.jpg",
+    "expectedOutputPath": "/images/exercises/plank.webp",
+    "outputPath": "/images/exercises/plank.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 657,
+      "height": 465
+    },
+    "dimensions": {
+      "width": 657,
+      "height": 465
+    },
+    "sourceFileSizeBytes": 16600,
+    "fileSizeBytes": 12752,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "preacher-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "preacher curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/preacher curl.jpg",
+    "expectedOutputPath": "/images/exercises/preacher-curl.webp",
+    "outputPath": "/images/exercises/preacher-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 576,
+      "height": 347
+    },
+    "dimensions": {
+      "width": 576,
+      "height": 347
+    },
+    "sourceFileSizeBytes": 18695,
+    "fileSizeBytes": 15516,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "pull-up": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "pull up.jpg",
+    "localSourcePath": "assets/exercise-image-sources/pull up.jpg",
+    "expectedOutputPath": "/images/exercises/pull-up.webp",
+    "outputPath": "/images/exercises/pull-up.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "dimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 26580,
+    "fileSizeBytes": 28672,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "push-up": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "push-ups.jpg",
+    "localSourcePath": "assets/exercise-image-sources/push-ups.jpg",
+    "expectedOutputPath": "/images/exercises/push-up.webp",
+    "outputPath": "/images/exercises/push-up.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 594,
+      "height": 336
+    },
+    "dimensions": {
+      "width": 594,
+      "height": 336
+    },
+    "sourceFileSizeBytes": 24908,
+    "fileSizeBytes": 24254,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "reverse-barbell-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "reverse barbell curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/reverse barbell curl.jpg",
+    "expectedOutputPath": "/images/exercises/reverse-barbell-curl.webp",
+    "outputPath": "/images/exercises/reverse-barbell-curl.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "dimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "sourceFileSizeBytes": 28260,
+    "fileSizeBytes": 26782,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "seated-calf-raise": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "seated calf raise.jpg",
+    "localSourcePath": "assets/exercise-image-sources/seated calf raise.jpg",
+    "expectedOutputPath": "/images/exercises/seated-calf-raise.webp",
+    "outputPath": "/images/exercises/seated-calf-raise.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "dimensions": {
+      "width": 565,
+      "height": 353
+    },
+    "sourceFileSizeBytes": 28559,
+    "fileSizeBytes": 28360,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "stair-climber": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "stair climber.jpg",
+    "localSourcePath": "assets/exercise-image-sources/stair climber.jpg",
+    "expectedOutputPath": "/images/exercises/stair-climber.webp",
+    "outputPath": "/images/exercises/stair-climber.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "dimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "sourceFileSizeBytes": 41221,
+    "fileSizeBytes": 45280,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "stationary-cycling": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "stationary cycling.jpg",
+    "localSourcePath": "assets/exercise-image-sources/stationary cycling.jpg",
+    "expectedOutputPath": "/images/exercises/stationary-cycling.webp",
+    "outputPath": "/images/exercises/stationary-cycling.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "dimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 30766,
+    "fileSizeBytes": 27414,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "straight-arm-pulldown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "straight arm pulldown.jpg",
+    "localSourcePath": "assets/exercise-image-sources/straight arm pulldown.jpg",
+    "expectedOutputPath": "/images/exercises/straight-arm-pulldown.webp",
+    "outputPath": "/images/exercises/straight-arm-pulldown.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "dimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 26906,
+    "fileSizeBytes": 25122,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "straight-bar-pushdown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "straight bar pushdown.jpg",
+    "localSourcePath": "assets/exercise-image-sources/straight bar pushdown.jpg",
+    "expectedOutputPath": "/images/exercises/straight-bar-pushdown.webp",
+    "outputPath": "/images/exercises/straight-bar-pushdown.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 654,
+      "height": 468
+    },
+    "dimensions": {
+      "width": 654,
+      "height": 468
+    },
+    "sourceFileSizeBytes": 30725,
+    "fileSizeBytes": 28068,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "t-bar-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "t bar row.jpg",
+    "localSourcePath": "assets/exercise-image-sources/t bar row.jpg",
+    "expectedOutputPath": "/images/exercises/t-bar-row.webp",
+    "outputPath": "/images/exercises/t-bar-row.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "dimensions": {
+      "width": 547,
+      "height": 365
+    },
+    "sourceFileSizeBytes": 26678,
+    "fileSizeBytes": 23272,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "treadmill-running": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "treadmill running.jpg",
+    "localSourcePath": "assets/exercise-image-sources/treadmill running.jpg",
+    "expectedOutputPath": "/images/exercises/treadmill-running.webp",
+    "outputPath": "/images/exercises/treadmill-running.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "dimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 45606,
+    "fileSizeBytes": 56498,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "wide-grip-lat-pulldown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "wide-grip-latpulldown.jpg",
+    "localSourcePath": "assets/exercise-image-sources/wide-grip-latpulldown.jpg",
+    "expectedOutputPath": "/images/exercises/wide-grip-lat-pulldown.webp",
+    "outputPath": "/images/exercises/wide-grip-lat-pulldown.webp",
+    "sourceFormat": "JPEG",
+    "sourceDimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "dimensions": {
+      "width": 447,
+      "height": 447
+    },
+    "sourceFileSizeBytes": 22072,
+    "fileSizeBytes": 17698,
+    "status": "processed",
+    "processingStatus": "processed",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "visually-reviewed",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Real person, exercise position, and relevant equipment were visually reviewed. Processed to WebP with Pillow; original source, photographer, and redistribution license were not supplied and remain unverified."
+  },
+  "arnold-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "arnold press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/arnold press.jpg",
+    "expectedOutputPath": "/images/exercises/arnold-press.webp",
+    "outputPath": "/images/exercises/arnold-press.webp",
+    "sourceDimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "sourceFileSizeBytes": 35649,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration, not a real-life exercise photograph."
+  },
+  "barbell-bent-over-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "barbell bent over row.jpg",
+    "localSourcePath": "assets/exercise-image-sources/barbell bent over row.jpg",
+    "expectedOutputPath": "/images/exercises/barbell-bent-over-row.webp",
+    "outputPath": "/images/exercises/barbell-bent-over-row.webp",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 31633,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Multi-panel comparison with arrows and text overlays."
+  },
+  "barbell-squat": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "barbell squat.jpg",
+    "localSourcePath": "assets/exercise-image-sources/barbell squat.jpg",
+    "expectedOutputPath": "/images/exercises/barbell-squat.webp",
+    "outputPath": "/images/exercises/barbell-squat.webp",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 28415,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "The person is setting up a barbell, not performing a squat."
+  },
+  "behind-the-back-wrist-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "behind back wrist curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/behind back wrist curl.jpg",
+    "expectedOutputPath": "/images/exercises/behind-the-back-wrist-curl.webp",
+    "outputPath": "/images/exercises/behind-the-back-wrist-curl.webp",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 22582,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "chest-dip": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "chest-dips.jpg",
+    "localSourcePath": "assets/exercise-image-sources/chest-dips.jpg",
+    "expectedOutputPath": "/images/exercises/chest-dip.webp",
+    "outputPath": "/images/exercises/chest-dip.webp",
+    "sourceDimensions": {
+      "width": 597,
+      "height": 335
+    },
+    "sourceFileSizeBytes": 37476,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Composite with prominent angle and promotional text overlays."
+  },
+  "close-grip-lat-pulldown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "close-grip-latpulldown.jpg",
+    "localSourcePath": "assets/exercise-image-sources/close-grip-latpulldown.jpg",
+    "expectedOutputPath": "/images/exercises/close-grip-lat-pulldown.webp",
+    "outputPath": "/images/exercises/close-grip-lat-pulldown.webp",
+    "sourceDimensions": {
+      "width": 350,
+      "height": 411
+    },
+    "sourceFileSizeBytes": 12591,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional illustration, not a real-life photo."
+  },
+  "dumbbell-pullover": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "dumbell-pullover.jpg",
+    "localSourcePath": "assets/exercise-image-sources/dumbell-pullover.jpg",
+    "expectedOutputPath": "/images/exercises/dumbbell-pullover.webp",
+    "outputPath": "/images/exercises/dumbbell-pullover.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 22126,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "face-pull": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "face pulls.jpg",
+    "localSourcePath": "assets/exercise-image-sources/face pulls.jpg",
+    "expectedOutputPath": "/images/exercises/face-pull.webp",
+    "outputPath": "/images/exercises/face-pull.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 26731,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "farmers-carry": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "farmer carry.jpg",
+    "localSourcePath": "assets/exercise-image-sources/farmer carry.jpg",
+    "expectedOutputPath": "/images/exercises/farmers-carry.webp",
+    "outputPath": "/images/exercises/farmers-carry.webp",
+    "sourceDimensions": {
+      "width": 462,
+      "height": 663
+    },
+    "sourceFileSizeBytes": 29321,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Photorealistic appearance includes incoherent equipment lettering; real-photo provenance cannot be established."
+  },
+  "front-raise": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "front raises.jpg",
+    "localSourcePath": "assets/exercise-image-sources/front raises.jpg",
+    "expectedOutputPath": "/images/exercises/front-raise.webp",
+    "outputPath": "/images/exercises/front-raise.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 19375,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Branded instructional illustration."
+  },
+  "triceps-kickback": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "kickbacks.jpg",
+    "localSourcePath": "assets/exercise-image-sources/kickbacks.jpg",
+    "expectedOutputPath": "/images/exercises/triceps-kickback.webp",
+    "outputPath": "/images/exercises/triceps-kickback.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 27404,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "machine-crunch": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "machine crunch.jpg",
+    "localSourcePath": "assets/exercise-image-sources/machine crunch.jpg",
+    "expectedOutputPath": "/images/exercises/machine-crunch.webp",
+    "outputPath": "/images/exercises/machine-crunch.webp",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 36829,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Product composite with equipment detail callouts."
+  },
+  "machine-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "machine row.jpg",
+    "localSourcePath": "assets/exercise-image-sources/machine row.jpg",
+    "expectedOutputPath": "/images/exercises/machine-row.webp",
+    "outputPath": "/images/exercises/machine-row.webp",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 27946,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional illustration."
+  },
+  "machine-shoulder-press": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "machine shoulder press.jpg",
+    "localSourcePath": "assets/exercise-image-sources/machine shoulder press.jpg",
+    "expectedOutputPath": "/images/exercises/machine-shoulder-press.webp",
+    "outputPath": "/images/exercises/machine-shoulder-press.webp",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 32284,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Promotional title and graphic overlays are embedded in the image."
+  },
+  "overhead-dumbbell-extension": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "overhead db extension.jpg",
+    "localSourcePath": "assets/exercise-image-sources/overhead db extension.jpg",
+    "expectedOutputPath": "/images/exercises/overhead-dumbbell-extension.webp",
+    "outputPath": "/images/exercises/overhead-dumbbell-extension.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 21392,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "reverse-pec-deck": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "reverse pec fly.jpg",
+    "localSourcePath": "assets/exercise-image-sources/reverse pec fly.jpg",
+    "expectedOutputPath": "/images/exercises/reverse-pec-deck.webp",
+    "outputPath": "/images/exercises/reverse-pec-deck.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 28461,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "reverse-wrist-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "reverse wrist curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/reverse wrist curl.jpg",
+    "expectedOutputPath": "/images/exercises/reverse-wrist-curl.webp",
+    "outputPath": "/images/exercises/reverse-wrist-curl.webp",
+    "sourceDimensions": {
+      "width": 400,
+      "height": 400
+    },
+    "sourceFileSizeBytes": 14825,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "rope-pushdown": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "rope push down.jpg",
+    "localSourcePath": "assets/exercise-image-sources/rope push down.jpg",
+    "expectedOutputPath": "/images/exercises/rope-pushdown.webp",
+    "outputPath": "/images/exercises/rope-pushdown.webp",
+    "sourceDimensions": {
+      "width": 417,
+      "height": 320
+    },
+    "sourceFileSizeBytes": 13582,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "seated-leg-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "seated leg curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/seated leg curl.jpg",
+    "expectedOutputPath": "/images/exercises/seated-leg-curl.webp",
+    "outputPath": "/images/exercises/seated-leg-curl.webp",
+    "sourceDimensions": {
+      "width": 335,
+      "height": 597
+    },
+    "sourceFileSizeBytes": 25178,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Promotional text and green check graphic are embedded in the image."
+  },
+  "seated-cable-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "seated-cable-rows.jpg",
+    "localSourcePath": "assets/exercise-image-sources/seated-cable-rows.jpg",
+    "expectedOutputPath": "/images/exercises/seated-cable-row.webp",
+    "outputPath": "/images/exercises/seated-cable-row.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 414
+    },
+    "sourceFileSizeBytes": 28910,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "skull-crusher": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "skull crushers.jpg",
+    "localSourcePath": "assets/exercise-image-sources/skull crushers.jpg",
+    "expectedOutputPath": "/images/exercises/skull-crusher.webp",
+    "outputPath": "/images/exercises/skull-crusher.webp",
+    "sourceDimensions": {
+      "width": 738,
+      "height": 360
+    },
+    "sourceFileSizeBytes": 21320,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "upright-row": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "upright row.jpg",
+    "localSourcePath": "assets/exercise-image-sources/upright row.jpg",
+    "expectedOutputPath": "/images/exercises/upright-row.webp",
+    "outputPath": "/images/exercises/upright-row.webp",
+    "sourceDimensions": {
+      "width": 678,
+      "height": 452
+    },
+    "sourceFileSizeBytes": 42657,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "Instructional line illustration."
+  },
+  "wrist-curl": {
+    "sourceType": "user-provided-local",
+    "sourceURL": null,
+    "creator": null,
+    "license": null,
+    "attribution": null,
+    "sourceFileName": "wrist curl.jpg",
+    "localSourcePath": "assets/exercise-image-sources/wrist curl.jpg",
+    "expectedOutputPath": "/images/exercises/wrist-curl.webp",
+    "outputPath": "/images/exercises/wrist-curl.webp",
+    "sourceDimensions": {
+      "width": 554,
+      "height": 554
+    },
+    "sourceFileSizeBytes": 24876,
+    "status": "rejected",
+    "processingStatus": "rejected",
+    "filenameMatchStatus": "matched",
+    "contentVerificationStatus": "rejected",
+    "licenseVerificationStatus": "unverified",
+    "verificationNotes": "The photograph shows a wrist-curl machine; the database entry uses dumbbells."
+  }
+}

@@ -1,0 +1,35 @@
+.app-layout {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.app-layout__main {
+  min-width: 0;
+  min-height: calc(100vh - 64px);
+  min-height: calc(100svh - 64px);
+  padding: var(--space-4) calc(var(--space-3) + var(--safe-right)) calc(104px + var(--safe-bottom)) calc(var(--space-3) + var(--safe-left));
+}
+
+.app-layout__content {
+  width: min(100%, 46rem);
+  min-width: 0;
+  margin-inline: auto;
+}
+
+@media (min-width: 900px) {
+  .app-layout {
+    padding-left: 236px;
+  }
+
+  .app-layout__main {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 52px 48px;
+  }
+
+  .app-layout__content {
+    width: min(100%, 62rem);
+    min-width: 0;
+    margin-inline: 0;
+  }
+}

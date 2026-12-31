@@ -1,0 +1,9 @@
+# FORGE progression targets
+
+Progression targets are optional deterministic guidance derived from completed records in `forge.workoutHistory.v1`. Defaults are 8–12 repetitions, 2.5 kg for upper-body external loads, 5 kg for leg-primary external loads, and one qualifying session. These are application defaults, not universal training advice.
+
+The rule uses the most recent completed session containing the exercise. It takes the last N valid completed sets, where N is the current routine's planned set count, as a working-set approximation. FORGE does not distinguish warm-ups from working sets. If N completed sets are unavailable, or the selected external-load sets use mixed weights, the engine requests manual review rather than inventing a target. High confidence requires at least two recent qualifying sessions with enough sets and internally consistent selected loads; otherwise, evidence is moderate or insufficient. These labels describe available evidence, not probabilities or guarantees.
+
+An external-load target increases only when every selected set reaches the configured upper repetition target. Otherwise, the current load is repeated unless a selected set is below the configured minimum, which requests manual review. Leg-primary exercises use the lower-body increment; other eligible categories use the smaller upper-body/other increment. Bodyweight exercises use repetition guidance only when logged external weight is 0 kg. Duration and distance tracking are unsupported.
+
+Settings are stored under `forge.progressionSettings.v1`. Targets explicitly accepted or entered during an active workout are stored separately under `forge.activeWorkoutTargets.v1`, keyed by workout session and session-exercise IDs. They never prefill actual weight or repetition values and never affect completed workout volume. Target entries are cleared after successful workout completion; stale entries cannot attach to another session.

@@ -1,0 +1,544 @@
+.workout-library {
+  margin-top: 34px;
+}
+
+.workout-library > .page__eyebrow {
+  margin-bottom: 10px;
+}
+
+.workout-library__link {
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.workout-library__link:hover {
+  border-color: #3a3d40;
+  background: #202225;
+}
+
+.workout-library__icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border: 1px solid #35383b;
+  border-radius: 12px;
+  color: var(--color-accent);
+}
+
+.workout-library__icon svg,
+.workout-library__arrow {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.8;
+}
+
+.workout-library__copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 5px;
+}
+
+.workout-library__title {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.workout-library__description {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.workout-library__arrow {
+  flex: 0 0 20px;
+  color: var(--color-muted);
+}
+
+.exercise-library {
+  min-width: 0;
+}
+
+.exercise-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.exercise-back-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  margin: -8px 0 13px -8px;
+  padding: 0 8px;
+  border-radius: 8px;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  font-weight: 550;
+  transition: color 140ms ease;
+}
+
+.exercise-back-link:hover {
+  color: var(--color-text);
+}
+
+.exercise-back-link svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.9;
+}
+
+.exercise-page-header {
+  margin: 0 0 25px;
+}
+
+.exercise-page-header h1,
+.exercise-detail__header h1,
+.exercise-detail__not-found-state h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2rem, 8vw, 2.7rem);
+  font-weight: 680;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+.exercise-library__controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 18px;
+}
+
+.exercise-library__toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 12px;
+}
+
+.exercise-search {
+  position: relative;
+  min-width: 0;
+}
+
+.exercise-search > input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 48px 0 42px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+
+.exercise-search > input::placeholder {
+  color: #777a7e;
+  opacity: 1;
+}
+
+.exercise-search > input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.exercise-search__icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  width: 18px;
+  height: 18px;
+  color: var(--color-muted);
+  pointer-events: none;
+  transform: translateY(-50%);
+  stroke-width: 1.8;
+}
+
+.exercise-search__clear {
+  position: absolute;
+  top: 50%;
+  right: 3px;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.exercise-search__clear:hover {
+  color: var(--color-text);
+}
+
+.exercise-search__clear svg {
+  width: 17px;
+  height: 17px;
+}
+
+.equipment-select {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  color: var(--color-muted);
+  font-size: 0.65rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.equipment-select select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0 38px 0 12px;
+  appearance: none;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 0.8125rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.equipment-select > svg {
+  position: absolute;
+  right: 11px;
+  bottom: 13px;
+  width: 17px;
+  height: 17px;
+  color: var(--color-muted);
+  pointer-events: none;
+}
+
+.exercise-filter-label {
+  margin: 0 0 9px;
+  color: var(--color-muted);
+  font-size: 0.65rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+}
+
+.exercise-muscle-filter__scroll {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 1px 1px 5px;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: var(--color-border) transparent;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.exercise-filter-pill {
+  display: inline-flex;
+  min-height: 44px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 13px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.exercise-filter-pill:hover {
+  border-color: #44474a;
+  color: var(--color-text);
+}
+
+.exercise-filter-pill.is-selected {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: #101113;
+}
+
+.exercise-filter-pill__check {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2.2;
+}
+
+.exercise-results {
+  margin-top: 25px;
+}
+
+.exercise-results__count {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+  font-size: 0.67rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+}
+
+.exercise-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exercise-card-list-item {
+  min-width: 0;
+}
+
+.exercise-card {
+  display: grid;
+  min-width: 0;
+  min-height: 102px;
+  grid-template-columns: 76px minmax(0, 1fr) 17px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+  background: var(--color-surface);
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.exercise-card:hover {
+  border-color: #3a3d40;
+  background: #202225;
+}
+
+.exercise-card__image {
+  width: 76px;
+  aspect-ratio: 1;
+  border-radius: 9px;
+}
+
+.exercise-card__image .exercise-image__fallback-icon {
+  width: 23px;
+  height: 23px;
+}
+
+.exercise-card__content {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.exercise-card__name {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+}
+
+.exercise-card__meta {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 4px;
+  color: var(--color-muted);
+  font-size: 0.7rem;
+  line-height: 1.2;
+}
+
+.exercise-card__tracking {
+  color: #a1a3a6;
+  font-size: 0.68rem;
+  line-height: 1.2;
+}
+
+.exercise-card__chevron {
+  width: 17px;
+  height: 17px;
+  color: var(--color-muted);
+  stroke-width: 1.8;
+}
+
+.exercise-empty-state {
+  display: grid;
+  justify-items: center;
+  padding: 31px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.exercise-empty-state > svg {
+  width: 23px;
+  height: 23px;
+  margin-bottom: 13px;
+  color: var(--color-muted);
+  stroke-width: 1.7;
+}
+
+.exercise-empty-state h3,
+.exercise-detail__not-found-state h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.exercise-empty-state > p:not(.page__eyebrow) {
+  margin: 7px 0 0;
+  color: var(--color-muted);
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.exercise-empty-state__clear {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 13px;
+  padding: 0 14px;
+  border: 1px solid #484b4f;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 550;
+}
+
+.exercise-empty-state__clear:hover {
+  border-color: var(--color-muted);
+}
+
+.exercise-detail__header {
+  margin-bottom: 22px;
+}
+
+.exercise-detail__header .page__eyebrow {
+  margin-bottom: 10px;
+}
+
+.exercise-detail__content {
+  display: grid;
+  gap: 17px;
+}
+
+.exercise-detail__image {
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.exercise-detail__image .exercise-image__fallback-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.exercise-detail__facts {
+  padding: 17px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.exercise-detail__facts h2 {
+  margin: 0 0 12px;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.exercise-detail__facts dl {
+  margin: 0;
+}
+
+.exercise-detail__fact {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.exercise-detail__fact dt {
+  color: var(--color-muted);
+}
+
+.exercise-detail__fact dd {
+  margin: 0;
+  color: var(--color-text);
+  font-weight: 520;
+  overflow-wrap: anywhere;
+}
+
+.exercise-detail__not-found-state {
+  margin-top: 12px;
+}
+
+.exercise-detail__not-found-state h1 {
+  font-size: 1.2rem;
+}
+
+.exercise-detail__not-found-state .page__eyebrow {
+  margin-bottom: 9px;
+}
+
+@media (min-width: 600px) {
+  .exercise-library__toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 210px);
+    align-items: end;
+  }
+
+  .exercise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (min-width: 850px) {
+  .exercise-detail__content {
+    grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+    align-items: start;
+    gap: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workout-library__link,
+  .exercise-back-link,
+  .exercise-card {
+    transition: none;
+  }
+}
